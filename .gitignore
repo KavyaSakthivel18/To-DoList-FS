@@ -32,3 +32,22 @@ build/
 ### VS Code ###
 .vscode/
 
+### Node / npm (Frontend) ###
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+### OS ###
+Thumbs.db
+.DS_Store
+*.log
+
